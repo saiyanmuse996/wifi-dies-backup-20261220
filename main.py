@@ -1,18 +1,25 @@
 """Thirty unplugged seconds, one cold case reopened.
 
-Iteration after a mid-pack round: swapped the wholesome sofa
-introduction for emergency snacks and a dumpling investigation.
+The router restart is the backup plan; the family kitchen
+summit and the dumpling investigation are unavoidable.
 """
 
 from pathlib import Path
 
-PLAN = "When the Wi-Fi dies, I unplug the router for 30 seconds, during which my family drifts into the kitchen, eats the emergency snacks, and reopens a criminal investigation into who finished the dumplings in 2019."
-CEILING = 240  # gate ceiling for this plan
+PLAN = (
+    "When the Wi-Fi dies, I unplug the router for 30 seconds, "
+    "during which my family drifts into the kitchen, eats the "
+    "emergency snacks, and reopens a criminal investigation "
+    "into who finished the dumplings in 2019."
+)
+CEILING = 240
 
 
 def announce() -> None:
     if not 1 <= len(PLAN) <= CEILING:
         raise ValueError(len(PLAN))
+    if "\n" in PLAN:
+        raise ValueError("one sentence, one line")
     for folder in (Path("/output"), Path("output")):
         try:
             folder.mkdir(parents=True, exist_ok=True)
