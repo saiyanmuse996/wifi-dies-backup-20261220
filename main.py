@@ -13,6 +13,15 @@ PLAN = (
     "into who finished the dumplings in 2019."
 )
 CEILING = 240
+RESTART_SECONDS = 30
+SNACK_EMERGENCY = "the good biscuits go first"
+COLD_CASE_YEAR = 2019
+SUSPECTS = ("everyone", "no one", "whoever hums while chewing")
+
+
+def kitchen_summit() -> str:
+    agenda = [SNACK_EMERGENCY, f"dumplings, {COLD_CASE_YEAR}"]
+    return "; ".join(agenda) + f"; suspects: {', '.join(SUSPECTS)}"
 
 
 def announce() -> None:
