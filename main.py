@@ -1,12 +1,12 @@
-"""The router goes dark and the room comes back.
+"""Thirty unplugged seconds, one cold case reopened.
 
-Thirty unplugged seconds are just long enough to meet the
-people sharing the sofa, and short enough to escape them.
+Iteration after a mid-pack round: swapped the wholesome sofa
+introduction for emergency snacks and a dumpling investigation.
 """
 
 from pathlib import Path
 
-PLAN = "When the Wi-Fi dies, I unplug the router, set a kitchen timer for thirty seconds, and use the silence to introduce myself to the people on my sofa before the blinking lights restore our separate lives."
+PLAN = "When the Wi-Fi dies, I unplug the router for 30 seconds, during which my family drifts into the kitchen, eats the emergency snacks, and reopens a criminal investigation into who finished the dumplings in 2019."
 CEILING = 240  # gate ceiling for this plan
 
 
